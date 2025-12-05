@@ -1,16 +1,15 @@
 1. THÔNG TIN CHUNG
 
-- Môn học: Design & Implementation Practice
-- Mục đích phần mềm: Quản lý thông tin sinh viên, thông tin khóa học và xử lý
-  các giao dịch đăng ký học[cite: 90].
+- Môn học: Công nghệ phần mềm
+- Mục đích phần mềm: Quản lý thông tin sinh viên, thông tin khóa học và xử lý các giao dịch đăng ký học.
 - Ngôn ngữ lập trình: Python
 - Công cụ phát triển: Visual Studio Code
 
-4. DANH SÁCH MODULE & CHỨC NĂNG
+2. DANH SÁCH MODULE & CHỨC NĂNG
 
 A. Student Module
 
-- Vai trò: Quản lý toàn bộ thông tin hồ sơ cá nhân của sinh viên[cite: 103].
+- Vai trò: Quản lý toàn bộ thông tin hồ sơ cá nhân của sinh viên.
 - Chức năng: Lưu trữ ID, Tên và hiển thị thông tin.
 
 B. Course Module
@@ -28,7 +27,7 @@ D. Admin Module
 - Vai trò: Quản trị hệ thống và can thiệp dữ liệu
 - Phụ thuộc: Có quyền thao tác xóa/sửa trên các module khác
 
-4. CẤU TRÚC THƯ MỤC PROJECT
+3. CẤU TRÚC THƯ MỤC PROJECT
 
 StudentManagementSystem/
 │
@@ -39,7 +38,7 @@ StudentManagementSystem/
 ├── Enrollment/ # Package chứa Enrollment Module
 └── Admin/ # Package chứa Admin Module
 
-5. HƯỚNG DẪN CÀI ĐẶT & CHẠY THỬ
+4. HƯỚNG DẪN CÀI ĐẶT & CHẠY THỬ
 
 Bước 1: Cài đặt môi trường
 
